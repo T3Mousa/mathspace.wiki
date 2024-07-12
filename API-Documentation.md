@@ -312,8 +312,9 @@ Returns the details of a class specified by its id.
 #### If the current user is a teacher:
 
     ```json
-{
-    "Class": {
+    {
+    "Class":
+      {
         "id": 1,
         "name": "Algebra - Period 1",
         "classImg": "https://loremflickr.com/640/480/nature?lock=7039012478910464",
@@ -624,8 +625,8 @@ Returns the details of a class specified by its id.
                 "email": "student2@user.io"
             }
         ]
+      }
     }
-}
     ```
 
   #### If the current user is a student:
@@ -2158,3 +2159,4 @@ Deletes an existing assignment.
       "message": "Assignment couldn't be found"
     }
     ```
+
