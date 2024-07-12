@@ -793,7 +793,7 @@ Updates and returns an existing class.
   * Body:
 
     ```json
-  {
+    {
       "id": 1,
       "name": "Algebra 1",
       "classImg": "class image url",
@@ -801,7 +801,7 @@ Updates and returns an existing class.
       "teacherId": 1,
       "Teacher": {
         "userId": 1
-    },
+        },
       "updatedAt": "2021-11-19 20:39:36"
     }
     ```
