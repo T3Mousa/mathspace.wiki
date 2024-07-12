@@ -332,7 +332,7 @@ Returns the details of a class specified by its id.
                           "firstName": "Demo",
                           "lastName": "Student",
                           "email": "demo_student@user.io"
-                      },
+                        },
                       "Grades": [
                           {
                               "assignmentId": 1,
@@ -354,9 +354,9 @@ Returns the details of a class specified by its id.
                               "assignmentId": 18,
                               "grade": null
                           }
-                      ],
+                        ],
                       "averageGrade": 92.7
-                  }
+                    }
               },
               {
                   "studentId": 2,
@@ -367,7 +367,7 @@ Returns the details of a class specified by its id.
                           "firstName": "First",
                           "lastName": "Student",
                           "email": "student1@user.io"
-                      },
+                        },
                       "Grades": [
                           {
                               "assignmentId": 1,
@@ -389,9 +389,9 @@ Returns the details of a class specified by its id.
                               "assignmentId": 18,
                               "grade": null
                           }
-                      ],
+                        ],
                       "averageGrade": 92.7
-                  }
+                    }
               },
               {
                   "studentId": 3,
@@ -402,7 +402,7 @@ Returns the details of a class specified by its id.
                           "firstName": "Second",
                           "lastName": "Student",
                           "email": "student2@user.io"
-                      },
+                        },
                       "Grades": [
                           {
                               "assignmentId": 1,
@@ -424,11 +424,11 @@ Returns the details of a class specified by its id.
                               "assignmentId": 18,
                               "grade": null
                           }
-                      ],
+                        ],
                       "averageGrade": 85.8
-                  }
+                    }
               }
-          ],
+            ],
           "ClassLessons": [
               {
                   "classId": 1,
@@ -439,7 +439,7 @@ Returns the details of a class specified by its id.
                       "lessonImg": "https://loremflickr.com/640/480/abstract?lock=2907514718912512",
                       "description": "Explore rational expressions and learn how to simplify them.",
                       "lessonContent": "Ultio repudiandae placeat. Balbus quam comprehendo cedo aperio culpa. Demo tempore decipio statim adflicto."
-                  }
+                    }
               },
               {
                   "classId": 1,
@@ -450,7 +450,7 @@ Returns the details of a class specified by its id.
                       "lessonImg": "",
                       "description": "lesson description",
                       "lessonContent": "https://mathspacebucket.s3.amazonaws.com/1713410873696.jpg"
-                  }
+                    }
               },
               {
                   "classId": 1,
@@ -461,7 +461,7 @@ Returns the details of a class specified by its id.
                       "lessonImg": "https://loremflickr.com/640/480/abstract?lock=843592721498112",
                       "description": "EDIT: Basic concepts and terminology in Algebra.",
                       "lessonContent": "https://mathspacebucket.s3.us-east-2.amazonaws.com/1713987190964.pdf"
-                  }
+                    }
               },
               {
                   "classId": 1,
@@ -472,7 +472,7 @@ Returns the details of a class specified by its id.
                       "lessonImg": "https://loremflickr.com/640/480/abstract?lock=3004288011862016",
                       "description": "Solving and graphing linear equations.",
                       "lessonContent": "https://mathspacebucket.s3.us-east-2.amazonaws.com/1713987253476.pdf"
-                  }
+                    }
               },
               {
                   "classId": 1,
@@ -483,7 +483,7 @@ Returns the details of a class specified by its id.
                       "lessonImg": "https://loremflickr.com/640/480/abstract?lock=6044128580206592",
                       "description": "Solving and graphing linear systems of equations.Corrupti surculus canto colligo sophismata ver. ",
                       "lessonContent": "https://mathspacebucket.s3.us-east-2.amazonaws.com/1713987512638.pdf"
-                  }
+                    }
               },
               {
                   "classId": 1,
@@ -494,7 +494,7 @@ Returns the details of a class specified by its id.
                       "lessonImg": "https://loremflickr.com/640/480/abstract?lock=4245355115839488",
                       "description": "Learn how to solve quadratic equations and analyze their graphs.",
                       "lessonContent": "https://mathspacebucket.s3.us-east-2.amazonaws.com/1713988470933.jpg"
-                  }
+                    }
               },
               {
                   "classId": 1,
@@ -505,9 +505,9 @@ Returns the details of a class specified by its id.
                       "lessonImg": "https://loremflickr.com/640/480/abstract?lock=6228190798282752",
                       "description": "Study polynomial functions and their properties.",
                       "lessonContent": "Somnus aequitas repudiandae deporto. Subiungo cerno strues victoria creta architecto socius atrocitas. Utique animi theatrum articulus quaerat."
-                  }
+                    }
               }
-          ],
+            ],
           "ClassAssignments": [
               {
                   "classId": 1,
@@ -540,8 +540,8 @@ Returns the details of a class specified by its id.
                               "isCompleted": false,
                               "grade": null
                           }
-                      ]
-                  }
+                        ]
+                    }
               },
               {
                   "classId": 1,
@@ -553,7 +553,7 @@ Returns the details of a class specified by its id.
                       "assignmentContent": "Patruus cohaero vos taedium paulatim vespillo. Velut assentator tibi. Trepide ultio aliquid rerum arma.",
                       "dueDate": "2023-09-01",
                       "Grades": []
-                  }
+                    }
               },
               {
                   "classId": 1,
@@ -565,7 +565,7 @@ Returns the details of a class specified by its id.
                       "assignmentContent": "Pecco crudelis concido absque cubo magnam. Vulgus sum veritatis acerbitas celer apostolus crudelis facilis uredo mollitia. Reiciendis curriculum dedecor quos annus corrumpo auditor.",
                       "dueDate": "2024-03-08",
                       "Grades": []
-                  }
+                    }
               },
               {
                   "classId": 1,
@@ -598,10 +598,10 @@ Returns the details of a class specified by its id.
                               "isCompleted": true,
                               "grade": "86.50"
                           }
-                      ]
-                  }
+                        ]
+                    }
               }
-          ],
+            ],
           "Students": [
               {
                   "studentId": 1,
@@ -624,9 +624,9 @@ Returns the details of a class specified by its id.
                   "lastName": "Student",
                   "email": "student2@user.io"
               }
-          ]
+            ]
         }
-      }
+    }
     ```
 
   #### If the current user is a student:
@@ -645,53 +645,53 @@ Returns the details of a class specified by its id.
         "firstName": "John",
         "lastName": "Smith",
         "email": "john.smith@gmail.com"
-      },
+        },
       "Lessons": [
-        {
-          "id": 1,
-          "title": ,
-          "lessonImg": ,
-          "description": ,
-          "lessonContent": ,
-        },
-        {
-          "id": 2,
-          "title": ,
-          "lessonImg": ,
-          "description": ,
-          "lessonContent": ,
-        }
-      ],
+          {
+            "id": 1,
+            "title": ,
+            "lessonImg": ,
+            "description": ,
+            "lessonContent": ,
+          },
+          {
+            "id": 2,
+            "title": ,
+            "lessonImg": ,
+            "description": ,
+            "lessonContent": ,
+          }
+        ],
       "Assignments": [
-        {
-          "id": 1,
-          "title": ,
-          "description": ,
-          "assignmentContent": ,
-          "dueDate": ,
-        },
-        {
-          "id": 2,
-          "title": ,
-          "description": ,
-          "assignmentContent": ,
-          "dueDate": ,
-        }
-      ],
+          {
+            "id": 1,
+            "title": ,
+            "description": ,
+            "assignmentContent": ,
+            "dueDate": ,
+          },
+          {
+            "id": 2,
+            "title": ,
+            "description": ,
+            "assignmentContent": ,
+            "dueDate": ,
+          }
+       ],
       "Grades": [
-        {
-          "id": 1,
-          "assignmentId": 1,
-          "isCompleted": true,
-          "grade": 99
-        },
-        {
-          "id": 2,
-          "assignmentId": 2,
-          "isCompleted": false,
-          "grade": null
-        }
-      ]
+          {
+            "id": 1,
+            "assignmentId": 1,
+            "isCompleted": true,
+            "grade": 99
+          },
+          {
+            "id": 2,
+            "assignmentId": 2,
+            "isCompleted": false,
+            "grade": null
+          }
+        ]
     }
     ```
 
@@ -2159,4 +2159,3 @@ Deletes an existing assignment.
       "message": "Assignment couldn't be found"
     }
     ```
-
