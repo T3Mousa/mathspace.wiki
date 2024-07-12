@@ -2,4 +2,4 @@
 
 ![db-schema]
 
-[db-schema]: ./backend/images/Mathspace_db_schema.png
+[db-schema]: backend/images/Mathspace_db_schema.png
