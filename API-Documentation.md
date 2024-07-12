@@ -313,8 +313,7 @@ Returns the details of a class specified by its id.
 
     ```json
     {
-      "Class":
-        {
+      "Class": {
           "id": 1,
           "name": "Algebra - Period 1",
           "classImg": "https://loremflickr.com/640/480/nature?lock=7039012478910464",
@@ -428,7 +427,7 @@ Returns the details of a class specified by its id.
                       "averageGrade": 85.8
                     }
               }
-            ],
+          ],
           "ClassLessons": [
               {
                   "classId": 1,
@@ -439,7 +438,7 @@ Returns the details of a class specified by its id.
                       "lessonImg": "https://loremflickr.com/640/480/abstract?lock=2907514718912512",
                       "description": "Explore rational expressions and learn how to simplify them.",
                       "lessonContent": "Ultio repudiandae placeat. Balbus quam comprehendo cedo aperio culpa. Demo tempore decipio statim adflicto."
-                    }
+                  }
               },
               {
                   "classId": 1,
@@ -450,7 +449,7 @@ Returns the details of a class specified by its id.
                       "lessonImg": "",
                       "description": "lesson description",
                       "lessonContent": "https://mathspacebucket.s3.amazonaws.com/1713410873696.jpg"
-                    }
+                  }
               },
               {
                   "classId": 1,
@@ -461,7 +460,7 @@ Returns the details of a class specified by its id.
                       "lessonImg": "https://loremflickr.com/640/480/abstract?lock=843592721498112",
                       "description": "EDIT: Basic concepts and terminology in Algebra.",
                       "lessonContent": "https://mathspacebucket.s3.us-east-2.amazonaws.com/1713987190964.pdf"
-                    }
+                  }
               },
               {
                   "classId": 1,
@@ -472,7 +471,7 @@ Returns the details of a class specified by its id.
                       "lessonImg": "https://loremflickr.com/640/480/abstract?lock=3004288011862016",
                       "description": "Solving and graphing linear equations.",
                       "lessonContent": "https://mathspacebucket.s3.us-east-2.amazonaws.com/1713987253476.pdf"
-                    }
+                  }
               },
               {
                   "classId": 1,
@@ -483,7 +482,7 @@ Returns the details of a class specified by its id.
                       "lessonImg": "https://loremflickr.com/640/480/abstract?lock=6044128580206592",
                       "description": "Solving and graphing linear systems of equations.Corrupti surculus canto colligo sophismata ver. ",
                       "lessonContent": "https://mathspacebucket.s3.us-east-2.amazonaws.com/1713987512638.pdf"
-                    }
+                  }
               },
               {
                   "classId": 1,
@@ -494,7 +493,7 @@ Returns the details of a class specified by its id.
                       "lessonImg": "https://loremflickr.com/640/480/abstract?lock=4245355115839488",
                       "description": "Learn how to solve quadratic equations and analyze their graphs.",
                       "lessonContent": "https://mathspacebucket.s3.us-east-2.amazonaws.com/1713988470933.jpg"
-                    }
+                  }
               },
               {
                   "classId": 1,
@@ -505,9 +504,9 @@ Returns the details of a class specified by its id.
                       "lessonImg": "https://loremflickr.com/640/480/abstract?lock=6228190798282752",
                       "description": "Study polynomial functions and their properties.",
                       "lessonContent": "Somnus aequitas repudiandae deporto. Subiungo cerno strues victoria creta architecto socius atrocitas. Utique animi theatrum articulus quaerat."
-                    }
+                  }
               }
-            ],
+          ],
           "ClassAssignments": [
               {
                   "classId": 1,
@@ -520,28 +519,28 @@ Returns the details of a class specified by its id.
                       "dueDate": "2024-03-08",
                       "Grades": [
                           {
-                              "id": 8,
-                              "assignmentId": 2,
-                              "studentId": 1,
-                              "isCompleted": false,
-                              "grade": null
+                            "id": 8,
+                            "assignmentId": 2,
+                            "studentId": 1,
+                            "isCompleted": false,
+                            "grade": null
                           },
                           {
-                              "id": 9,
-                              "assignmentId": 2,
-                              "studentId": 2,
-                              "isCompleted": false,
-                              "grade": null
+                            "id": 9,
+                            "assignmentId": 2,
+                            "studentId": 2,
+                            "isCompleted": false,
+                            "grade": null
                           },
                           {
-                              "id": 10,
-                              "assignmentId": 2,
-                              "studentId": 3,
-                              "isCompleted": false,
-                              "grade": null
+                            "id": 10,
+                            "assignmentId": 2,
+                            "studentId": 3,
+                            "isCompleted": false,
+                            "grade": null
                           }
-                        ]
-                    }
+                      ]
+                  }
               },
               {
                   "classId": 1,
@@ -553,7 +552,7 @@ Returns the details of a class specified by its id.
                       "assignmentContent": "Patruus cohaero vos taedium paulatim vespillo. Velut assentator tibi. Trepide ultio aliquid rerum arma.",
                       "dueDate": "2023-09-01",
                       "Grades": []
-                    }
+                  }
               },
               {
                   "classId": 1,
@@ -565,7 +564,7 @@ Returns the details of a class specified by its id.
                       "assignmentContent": "Pecco crudelis concido absque cubo magnam. Vulgus sum veritatis acerbitas celer apostolus crudelis facilis uredo mollitia. Reiciendis curriculum dedecor quos annus corrumpo auditor.",
                       "dueDate": "2024-03-08",
                       "Grades": []
-                    }
+                  }
               },
               {
                   "classId": 1,
@@ -578,54 +577,54 @@ Returns the details of a class specified by its id.
                       "dueDate": "2024-09-08",
                       "Grades": [
                           {
-                              "id": 1,
-                              "assignmentId": 1,
-                              "studentId": 1,
-                              "isCompleted": true,
-                              "grade": "97.50"
+                            "id": 1,
+                            "assignmentId": 1,
+                            "studentId": 1,
+                            "isCompleted": true,
+                            "grade": "97.50"
                           },
                           {
-                              "id": 2,
-                              "assignmentId": 1,
-                              "studentId": 2,
-                              "isCompleted": true,
-                              "grade": "90.50"
+                            "id": 2,
+                            "assignmentId": 1,
+                            "studentId": 2,
+                            "isCompleted": true,
+                            "grade": "90.50"
                           },
                           {
-                              "id": 3,
-                              "assignmentId": 1,
-                              "studentId": 3,
-                              "isCompleted": true,
-                              "grade": "86.50"
+                            "id": 3,
+                            "assignmentId": 1,
+                            "studentId": 3,
+                            "isCompleted": true,
+                            "grade": "86.50"
                           }
-                        ]
-                    }
+                      ]
+                  }
               }
-            ],
+          ],
           "Students": [
               {
-                  "studentId": 1,
-                  "userId": 4,
-                  "firstName": "Demo",
-                  "lastName": "Student",
-                  "email": "demo_student@user.io"
+                "studentId": 1,
+                "userId": 4,
+                "firstName": "Demo",
+                "lastName": "Student",
+                "email": "demo_student@user.io"
               },
               {
-                  "studentId": 2,
-                  "userId": 5,
-                  "firstName": "First",
-                  "lastName": "Student",
-                  "email": "student1@user.io"
+                "studentId": 2,
+                "userId": 5,
+                "firstName": "First",
+                "lastName": "Student",
+                "email": "student1@user.io"
               },
               {
-                  "studentId": 3,
-                  "userId": 6,
-                  "firstName": "Second",
-                  "lastName": "Student",
-                  "email": "student2@user.io"
+                "studentId": 3,
+                "userId": 6,
+                "firstName": "Second",
+                "lastName": "Student",
+                "email": "student2@user.io"
               }
-            ]
-        }
+          ]
+      }
     }
     ```
 
@@ -1389,36 +1388,36 @@ Returns the details of a lesson specified by its id.
 #### If the current user is a teacher:
 
     ```json
-{
-    "Lesson": {
-        "id": 1,
-        "title": "Introduction to Algebra  edit1",
-        "lessonImg": "https://loremflickr.com/640/480/abstract?lock=843592721498112",
-        "description": "EDIT: Basic concepts and terminology in Algebra.Turba rerum argumentum demo atrocitas vomito addo beneficium. Tepesco terra cattus demens varietas angustus. Corpus infit derelinquo comedo.",
-        "lessonContent": "https://mathspacebucket.s3.us-east-2.amazonaws.com/1713987190964.pdf",
-        "teacherId": 1,
-        "createdAt": "2024-04-18T02:44:31.709Z",
-        "updatedAt": "2024-04-24T19:33:11.586Z",
-        "LessonClasses": [
-            {
-                "classId": 1,
-                "className": "Algebra - Period 1",
-                "teacherId": 1,
-                "teacherUserId": 1
-            },
-            {
-                "classId": 2,
-                "className": "Algebra - Period 2",
-                "teacherId": 1,
-                "teacherUserId": 1
-            }
-        ],
-        "LessonTeacherFirstName": "Demo",
-        "LessonTeacherLastName": "Teacher",
-        "LessonTeacherUserId": 1
-    }
-}
-```
+    {
+      "Lesson": {
+          "id": 1,
+          "title": "Introduction to Algebra  edit1",
+          "lessonImg": "https://loremflickr.com/640/480/abstract?lock=843592721498112",
+          "description": "EDIT: Basic concepts and terminology in Algebra.Turba rerum argumentum demo atrocitas vomito addo beneficium. Tepesco terra cattus demens varietas angustus. Corpus infit derelinquo comedo.",
+          "lessonContent": "https://mathspacebucket.s3.us-east-2.amazonaws.com/1713987190964.pdf",
+          "teacherId": 1,
+          "createdAt": "2024-04-18T02:44:31.709Z",
+          "updatedAt": "2024-04-24T19:33:11.586Z",
+          "LessonClasses": [
+              {
+                  "classId": 1,
+                  "className": "Algebra - Period 1",
+                  "teacherId": 1,
+                  "teacherUserId": 1
+              },
+              {
+                  "classId": 2,
+                  "className": "Algebra - Period 2",
+                  "teacherId": 1,
+                  "teacherUserId": 1
+              }
+          ],
+          "LessonTeacherFirstName": "Demo",
+          "LessonTeacherLastName": "Teacher",
+          "LessonTeacherUserId": 1
+      }
+  }
+  ```
 
 
 * Error response: Couldn't find a Lesson with the specified id
@@ -1462,7 +1461,7 @@ Creates and returns a new lesson that can be assigned to any classes owned by th
     * Content-Type: application/json
   * Body:
 
-```json
+  ```json
     {
     "lessonImg": "",
     "id": 40,
@@ -1473,7 +1472,7 @@ Creates and returns a new lesson that can be assigned to any classes owned by th
     "updatedAt": "2024-04-30T15:55:54.619Z",
     "createdAt": "2024-04-30T15:55:54.619Z"
     }
-```
+  ```
 
 ### Edit a Lesson
 
@@ -1488,14 +1487,14 @@ Updates and returns an existing lesson.
     * Content-Type: application/json
   * Body:
 
-```json
+  ```json
     {
       "title": "Edited lesson for Algebra 1 & 2",
       "description": "Edited Algebra 1 & 2 combo lesson description.",
       "lessonContent": "Edited lesson content can be uploaded here.",
       "selectedClasses": [1]
     }
-```
+  ```
 
 * Successful Response
   * Status Code: 200
@@ -1503,19 +1502,19 @@ Updates and returns an existing lesson.
     * Content-Type: application/json
   * Body:
 
-```json
- {
-    "id": 40,
-    "title": "Edited lesson for Algebra 1 & 2",
-    "lessonImg": "",
-    "description": "Edited Algebra 1 & 2 combo lesson description.",
-    "lessonContent": "Lesson content can be uploaded here.",
-    "teacherId": 1,
-    "createdAt": "2024-04-30T15:55:54.619Z",
-    "updatedAt": "2024-05-01T01:55:11.958Z",
-    "ClassLessons": []
-}
-```
+  ```json
+    {
+        "id": 40,
+        "title": "Edited lesson for Algebra 1 & 2",
+        "lessonImg": "",
+        "description": "Edited Algebra 1 & 2 combo lesson description.",
+        "lessonContent": "Lesson content can be uploaded here.",
+        "teacherId": 1,
+        "createdAt": "2024-04-30T15:55:54.619Z",
+        "updatedAt": "2024-05-01T01:55:11.958Z",
+        "ClassLessons": []
+    }
+  ```
 
 * Error Response: Body validation error
   * Status Code: 400
@@ -1523,7 +1522,7 @@ Updates and returns an existing lesson.
     * Content-Type: application/json
   * Body:
 
-```json
+  ```json
     {
       "message": "Bad Request", // (or "Validation error" if generated by Sequelize),
       "errors": {
@@ -1532,7 +1531,7 @@ Updates and returns an existing lesson.
         "description": "Lesson description is required",
       }
     }
-```
+  ```
 
 * Error response: Couldn't find a Class with the specified id
   * Status Code: 404
@@ -1540,11 +1539,11 @@ Updates and returns an existing lesson.
     * Content-Type: application/json
   * Body:
 
-```json
+  ```json
     {
       "message": "Lesson couldn't be found"
     }
-```
+  ```
 
 ### Delete a Lesson
 
@@ -1564,9 +1563,9 @@ Deletes an existing lesson.
   * Body:
 
     ```json
-    {
-      "message": "Successfully deleted"
-    }
+      {
+        "message": "Successfully deleted"
+      }
     ```
 
 * Error response: Couldn't find an Lesson with the specified id
@@ -1576,9 +1575,9 @@ Deletes an existing lesson.
   * Body:
 
     ```json
-    {
-      "message": "Lesson couldn't be found"
-    }
+      {
+        "message": "Lesson couldn't be found"
+      }
     ```
 
 
@@ -1603,334 +1602,334 @@ Returns all the assignments created by all teacher users
     * Content-Type: application/json
   * Body:
 
-```json
-{
-    "Assignments": [
-        {
-            "id": 2,
-            "title": "Solving Systems of Equations",
-            "description": "Practice solving systems of linear equations graphically and algebraically.",
-            "assignmentContent": "Suspendo denego tredecim audeo quos cedo creo cruentus tersus videlicet. Defungo comis velut earum claustrum sperno virgo curso volutabrum. Calamitas depulso perferendis tactus tutis subnecto audax vix.",
-            "dueDate": "2024-03-08",
-            "teacherId": 1,
-            "createdAt": "2024-04-18T02:44:31.742Z",
-            "updatedAt": "2024-04-18T02:44:31.742Z",
-            "AssignmentClasses": [
-                {
-                    "classId": 1,
-                    "className": "Algebra - Period 1",
-                    "teacherId": 1
-                },
-                {
-                    "classId": 2,
-                    "className": "Algebra - Period 2",
-                    "teacherId": 1
-                }
-            ],
-            "AssignmentTeacherFirstName": "Demo",
-            "AssignmentTeacherLastName": "Teacher"
-        },
-        {
-            "id": 7,
-            "title": "Solving Quadratic Equations",
-            "description": "Practice solving quadratic equations and graphing parabolas.",
-            "assignmentContent": "Patruus cohaero vos taedium paulatim vespillo. Velut assentator tibi. Trepide ultio aliquid rerum arma.",
-            "dueDate": "2023-09-01",
-            "teacherId": 1,
-            "createdAt": "2024-04-18T02:44:31.742Z",
-            "updatedAt": "2024-04-18T02:44:31.742Z",
-            "AssignmentClasses": [
-                {
-                    "classId": 1,
-                    "className": "Algebra - Period 1",
-                    "teacherId": 1
-                },
-                {
-                    "classId": 2,
-                    "className": "Algebra - Period 2",
-                    "teacherId": 1
-                }
-            ],
-            "AssignmentTeacherFirstName": "Demo",
-            "AssignmentTeacherLastName": "Teacher"
-        },
-        {
-            "id": 8,
-            "title": "Properties of Polynomial Functions",
-            "description": "Practice identifying properties of polynomial functions graphically and algebraically.",
-            "assignmentContent": "Pecco crudelis concido absque cubo magnam. Vulgus sum veritatis acerbitas celer apostolus crudelis facilis uredo mollitia. Reiciendis curriculum dedecor quos annus corrumpo auditor.",
-            "dueDate": "2024-03-08",
-            "teacherId": 1,
-            "createdAt": "2024-04-18T02:44:31.742Z",
-            "updatedAt": "2024-04-18T02:44:31.742Z",
-            "AssignmentClasses": [
-                {
-                    "classId": 1,
-                    "className": "Algebra - Period 1",
-                    "teacherId": 1
-                },
-                {
-                    "classId": 2,
-                    "className": "Algebra - Period 2",
-                    "teacherId": 1
-                }
-            ],
-            "AssignmentTeacherFirstName": "Demo",
-            "AssignmentTeacherLastName": "Teacher"
-        },
-        {
-            "id": 13,
-            "title": "Introduction to Shapes and Figures",
-            "description": "Explore basic 2D geometric shapes and 3D figures and their properties.",
-            "assignmentContent": "Articulus nobis creator laboriosam solutio abeo defluo. Animi celo cohibeo cupiditas certus degusto capto acidus. Vitium ipsam considero repellendus chirographum adfero ab vindico paulatim approbo.",
-            "dueDate": "2023-09-15",
-            "teacherId": 1,
-            "createdAt": "2024-04-18T02:44:31.742Z",
-            "updatedAt": "2024-04-18T02:44:31.742Z",
-            "AssignmentClasses": [
-                {
-                    "classId": 3,
-                    "className": "Geometry - Period 3",
-                    "teacherId": 1
-                }
-            ],
-            "AssignmentTeacherFirstName": "Demo",
-            "AssignmentTeacherLastName": "Teacher"
-        },
-        {
-            "id": 14,
-            "title": "Finding Area and Perimeter",
-            "description": "Calculate area and perimeter for basic 2D geometric shapes.",
-            "assignmentContent": "Tubineus talio audentia vivo vestrum corroboro ustulo bestia enim adicio. Alias trado urbs stips aliqua asperiores arma. Administratio calco illum campana vigor velit.",
-            "dueDate": "2023-09-30",
-            "teacherId": 1,
-            "createdAt": "2024-04-18T02:44:31.742Z",
-            "updatedAt": "2024-04-18T02:44:31.742Z",
-            "AssignmentClasses": [
-                {
-                    "classId": 3,
-                    "className": "Geometry - Period 3",
-                    "teacherId": 1
-                }
-            ],
-            "AssignmentTeacherFirstName": "Demo",
-            "AssignmentTeacherLastName": "Teacher"
-        },
-        {
-            "id": 15,
-            "title": "Finding Volume",
-            "description": "Calculate volume for basic 3D geometric figures.",
-            "assignmentContent": "Beatus agnitio tener crustulum aufero vaco degero adsuesco illum. Demergo advoco textilis caries totus. Degero crur textilis decretum curo ara creator.",
-            "dueDate": "2024-03-08",
-            "teacherId": 1,
-            "createdAt": "2024-04-18T02:44:31.742Z",
-            "updatedAt": "2024-04-18T02:44:31.742Z",
-            "AssignmentClasses": [
-                {
-                    "classId": 3,
-                    "className": "Geometry - Period 3",
-                    "teacherId": 1
-                }
-            ],
-            "AssignmentTeacherFirstName": "Demo",
-            "AssignmentTeacherLastName": "Teacher"
-        },
-        {
-            "id": 3,
-            "title": "Solving Linear Equations",
-            "description": "Practice solving basic linear equations with one variable.",
-            "assignmentContent": "Viridis animus cinis deleniti cinis sulum candidus. Deleniti ara capitulus aestus verbum uberrime nobis. Abeo labore aegrotatio admoneo volva denuncio solum ago voluptate aptus.",
-            "dueDate": "2023-09-08",
-            "teacherId": 2,
-            "createdAt": "2024-04-18T02:44:31.742Z",
-            "updatedAt": "2024-04-18T02:44:31.742Z",
-            "AssignmentTeacherFirstName": "First",
-            "AssignmentTeacherLastName": "Teacher"
-        },
-        {
-            "id": 4,
-            "title": "Solving Systems of Equations",
-            "description": "Practice solving systems of linear equations graphically and algebraically.",
-            "assignmentContent": "Cedo vulariter sono temeritas voluptatum conqueror. Tandem argentum vestrum aegrus tutis adulescens solum ocer vinum. Cibo confugo nisi sono coadunatio arguo animus.",
-            "dueDate": "2024-03-08",
-            "teacherId": 2,
-            "createdAt": "2024-04-18T02:44:31.742Z",
-            "updatedAt": "2024-04-18T02:44:31.742Z",
-            "AssignmentTeacherFirstName": "First",
-            "AssignmentTeacherLastName": "Teacher"
-        },
-        {
-            "id": 9,
-            "title": "Solving Quadratic Equations",
-            "description": "Practice solving quadratic equations and graphing parabolas.",
-            "assignmentContent": "Vulpes decerno vilicus curia. Defungo sui canis dignissimos. Praesentium super votum.",
-            "dueDate": "2023-09-01",
-            "teacherId": 2,
-            "createdAt": "2024-04-18T02:44:31.742Z",
-            "updatedAt": "2024-04-18T02:44:31.742Z",
-            "AssignmentTeacherFirstName": "First",
-            "AssignmentTeacherLastName": "Teacher"
-        },
-        {
-            "id": 10,
-            "title": "Properties of Polynomial Functions",
-            "description": "Practice identifying properties of polynomial functions graphically and algebraically.",
-            "assignmentContent": "Torrens quibusdam venia absconditus. Averto comburo cauda. At admoneo curo speciosus culpa hic vitiosus ipsa.",
-            "dueDate": "2024-03-08",
-            "teacherId": 2,
-            "createdAt": "2024-04-18T02:44:31.742Z",
-            "updatedAt": "2024-04-18T02:44:31.742Z",
-            "AssignmentTeacherFirstName": "First",
-            "AssignmentTeacherLastName": "Teacher"
-        },
-        {
-            "id": 16,
-            "title": "Introduction to Shapes and Figures",
-            "description": "Explore basic 2D geometric shapes and 3D figures and their properties.",
-            "assignmentContent": "Color cuius veritas theca. Tyrannus degenero careo sustineo defero cui calamitas nemo creator. Sordeo concido despecto caveo.",
-            "dueDate": "2023-09-15",
-            "teacherId": 2,
-            "createdAt": "2024-04-18T02:44:31.742Z",
-            "updatedAt": "2024-04-18T02:44:31.742Z",
-            "AssignmentTeacherFirstName": "First",
-            "AssignmentTeacherLastName": "Teacher"
-        },
-        {
-            "id": 17,
-            "title": "Finding Area and Perimeter",
-            "description": "Calculate area and perimeter for basic 2D geometric shapes.",
-            "assignmentContent": "Clarus tenax surgo pauci cavus paulatim aspernatur bestia vigilo cunabula. Valetudo officia autus clementia territo terebro. Adversus acies inflammatio volva timidus appello admoveo.",
-            "dueDate": "2023-09-30",
-            "teacherId": 2,
-            "createdAt": "2024-04-18T02:44:31.742Z",
-            "updatedAt": "2024-04-18T02:44:31.742Z",
-            "AssignmentTeacherFirstName": "First",
-            "AssignmentTeacherLastName": "Teacher"
-        },
-        {
-            "id": 18,
-            "title": "Finding Volume",
-            "description": "Calculate volume for basic 3D geometric figures.",
-            "assignmentContent": "Cogo charisma quidem speciosus sumptus rem audio quo verto. Vere dolor auxilium vivo doloribus aetas. Porro aer aiunt amissio summisse comminor cito.",
-            "dueDate": "2024-03-08",
-            "teacherId": 2,
-            "createdAt": "2024-04-18T02:44:31.742Z",
-            "updatedAt": "2024-04-18T02:44:31.742Z",
-            "AssignmentTeacherFirstName": "First",
-            "AssignmentTeacherLastName": "Teacher"
-        },
-        {
-            "id": 5,
-            "title": "Solving Linear Equations",
-            "description": "Practice solving basic linear equations with one variable.",
-            "assignmentContent": "Audax conspergo adficio tutamen. Torrens amaritudo crux surgo doloremque deripio absorbeo. Ciminatio stipes culpo beatae placeat officiis ambitus.",
-            "dueDate": "2023-09-08",
-            "teacherId": 3,
-            "createdAt": "2024-04-18T02:44:31.742Z",
-            "updatedAt": "2024-04-18T02:44:31.742Z",
-            "AssignmentTeacherFirstName": "Third",
-            "AssignmentTeacherLastName": "Teacher"
-        },
-        {
-            "id": 6,
-            "title": "Solving Systems of Equations",
-            "description": "Practice solving systems of linear equations graphically and algebraically.",
-            "assignmentContent": "Calamitas turba cresco auctor ipsa custodia volup. Viduo demulceo convoco creo collum veritas suffoco. Testimonium vorax depulso apparatus deorsum.",
-            "dueDate": "2024-03-08",
-            "teacherId": 3,
-            "createdAt": "2024-04-18T02:44:31.742Z",
-            "updatedAt": "2024-04-18T02:44:31.742Z",
-            "AssignmentTeacherFirstName": "Third",
-            "AssignmentTeacherLastName": "Teacher"
-        },
-        {
-            "id": 11,
-            "title": "Solving Quadratic Equations",
-            "description": "Practice solving quadratic equations and graphing parabolas.",
-            "assignmentContent": "Anser speciosus adsuesco. Conscendo decipio cribro. Pecto absconditus infit sublime carus.",
-            "dueDate": "2023-09-01",
-            "teacherId": 3,
-            "createdAt": "2024-04-18T02:44:31.742Z",
-            "updatedAt": "2024-04-18T02:44:31.742Z",
-            "AssignmentTeacherFirstName": "Third",
-            "AssignmentTeacherLastName": "Teacher"
-        },
-        {
-            "id": 12,
-            "title": "Properties of Polynomial Functions",
-            "description": "Practice identifying properties of polynomial functions graphically and algebraically.",
-            "assignmentContent": "Articulus vir angelus teres villa exercitationem calcar vulariter. Sollicito tui adficio cetera commodo soleo vicinus. Cado volaticus desidero spero cauda desipio.",
-            "dueDate": "2024-03-08",
-            "teacherId": 3,
-            "createdAt": "2024-04-18T02:44:31.742Z",
-            "updatedAt": "2024-04-18T02:44:31.742Z",
-            "AssignmentTeacherFirstName": "Third",
-            "AssignmentTeacherLastName": "Teacher"
-        },
-        {
-            "id": 19,
-            "title": "Introduction to Shapes and Figures",
-            "description": "Explore basic 2D geometric shapes and 3D figures and their properties.",
-            "assignmentContent": "A votum vinculum aro ulterius benigne. Vindico templum ventito cariosus praesentium usitas. Amplus contabesco cavus.",
-            "dueDate": "2023-09-15",
-            "teacherId": 3,
-            "createdAt": "2024-04-18T02:44:31.742Z",
-            "updatedAt": "2024-04-18T02:44:31.742Z",
-            "AssignmentTeacherFirstName": "Third",
-            "AssignmentTeacherLastName": "Teacher"
-        },
-        {
-            "id": 20,
-            "title": "Finding Area and Perimeter",
-            "description": "Calculate area and perimeter for basic 2D geometric shapes.",
-            "assignmentContent": "Taedium vilicus tantum comitatus aeger audeo trucido incidunt vorago verbum. Perferendis unde capitulus amplexus amplus debitis conduco angulus consequatur delicate. Capio pecco volva supplanto clamo corporis verecundia.",
-            "dueDate": "2023-09-30",
-            "teacherId": 3,
-            "createdAt": "2024-04-18T02:44:31.742Z",
-            "updatedAt": "2024-04-18T02:44:31.742Z",
-            "AssignmentTeacherFirstName": "Third",
-            "AssignmentTeacherLastName": "Teacher"
-        },
-        {
-            "id": 21,
-            "title": "Finding Volume",
-            "description": "Calculate volume for basic 3D geometric figures.",
-            "assignmentContent": "Sponte accusator creber eveniet ciminatio complectus patrocinor cohaero saepe. Contabesco suffragium cuppedia. Curvo charisma maxime tot.",
-            "dueDate": "2024-03-08",
-            "teacherId": 3,
-            "createdAt": "2024-04-18T02:44:31.742Z",
-            "updatedAt": "2024-04-18T02:44:31.742Z",
-            "AssignmentTeacherFirstName": "Third",
-            "AssignmentTeacherLastName": "Teacher"
-        },
-        {
-            "id": 1,
-            "title": "Solving Linear Equations",
-            "description": "Practice solving basic linear equations with one variable.",
-            "assignmentContent": "Thymbra cras varius suffoco assumenda caste thymbra comes ustilo auditor. Sustineo ter cubo cognomen odio viriliter. Conatus teneo absque arx corpus vigor.",
-            "dueDate": "2024-09-08",
-            "teacherId": 1,
-            "createdAt": "2024-04-18T02:44:31.742Z",
-            "updatedAt": "2024-04-25T20:20:35.900Z",
-            "AssignmentClasses": [
-                {
-                    "classId": 1,
-                    "className": "Algebra - Period 1",
-                    "teacherId": 1
-                },
-                {
-                    "classId": 2,
-                    "className": "Algebra - Period 2",
-                    "teacherId": 1
-                }
-            ],
-            "AssignmentTeacherFirstName": "Demo",
-            "AssignmentTeacherLastName": "Teacher"
-        }
-    ]
-}
+  ```json
+    {
+      "Assignments": [
+          {
+              "id": 2,
+              "title": "Solving Systems of Equations",
+              "description": "Practice solving systems of linear equations graphically and algebraically.",
+              "assignmentContent": "Suspendo denego tredecim audeo quos cedo creo cruentus tersus videlicet. Defungo comis velut earum claustrum sperno virgo curso volutabrum. Calamitas depulso perferendis tactus tutis subnecto audax vix.",
+              "dueDate": "2024-03-08",
+              "teacherId": 1,
+              "createdAt": "2024-04-18T02:44:31.742Z",
+              "updatedAt": "2024-04-18T02:44:31.742Z",
+              "AssignmentClasses": [
+                  {
+                      "classId": 1,
+                      "className": "Algebra - Period 1",
+                      "teacherId": 1
+                  },
+                  {
+                      "classId": 2,
+                      "className": "Algebra - Period 2",
+                      "teacherId": 1
+                  }
+              ],
+              "AssignmentTeacherFirstName": "Demo",
+              "AssignmentTeacherLastName": "Teacher"
+          },
+          {
+              "id": 7,
+              "title": "Solving Quadratic Equations",
+              "description": "Practice solving quadratic equations and graphing parabolas.",
+              "assignmentContent": "Patruus cohaero vos taedium paulatim vespillo. Velut assentator tibi. Trepide ultio aliquid rerum arma.",
+              "dueDate": "2023-09-01",
+              "teacherId": 1,
+              "createdAt": "2024-04-18T02:44:31.742Z",
+              "updatedAt": "2024-04-18T02:44:31.742Z",
+              "AssignmentClasses": [
+                  {
+                      "classId": 1,
+                      "className": "Algebra - Period 1",
+                      "teacherId": 1
+                  },
+                  {
+                      "classId": 2,
+                      "className": "Algebra - Period 2",
+                      "teacherId": 1
+                  }
+              ],
+              "AssignmentTeacherFirstName": "Demo",
+              "AssignmentTeacherLastName": "Teacher"
+          },
+          {
+              "id": 8,
+              "title": "Properties of Polynomial Functions",
+              "description": "Practice identifying properties of polynomial functions graphically and algebraically.",
+              "assignmentContent": "Pecco crudelis concido absque cubo magnam. Vulgus sum veritatis acerbitas celer apostolus crudelis facilis uredo mollitia. Reiciendis curriculum dedecor quos annus corrumpo auditor.",
+              "dueDate": "2024-03-08",
+              "teacherId": 1,
+              "createdAt": "2024-04-18T02:44:31.742Z",
+              "updatedAt": "2024-04-18T02:44:31.742Z",
+              "AssignmentClasses": [
+                  {
+                      "classId": 1,
+                      "className": "Algebra - Period 1",
+                      "teacherId": 1
+                  },
+                  {
+                      "classId": 2,
+                      "className": "Algebra - Period 2",
+                      "teacherId": 1
+                  }
+              ],
+              "AssignmentTeacherFirstName": "Demo",
+              "AssignmentTeacherLastName": "Teacher"
+          },
+          {
+              "id": 13,
+              "title": "Introduction to Shapes and Figures",
+              "description": "Explore basic 2D geometric shapes and 3D figures and their properties.",
+              "assignmentContent": "Articulus nobis creator laboriosam solutio abeo defluo. Animi celo cohibeo cupiditas certus degusto capto acidus. Vitium ipsam considero repellendus chirographum adfero ab vindico paulatim approbo.",
+              "dueDate": "2023-09-15",
+              "teacherId": 1,
+              "createdAt": "2024-04-18T02:44:31.742Z",
+              "updatedAt": "2024-04-18T02:44:31.742Z",
+              "AssignmentClasses": [
+                  {
+                      "classId": 3,
+                      "className": "Geometry - Period 3",
+                      "teacherId": 1
+                  }
+              ],
+              "AssignmentTeacherFirstName": "Demo",
+              "AssignmentTeacherLastName": "Teacher"
+          },
+          {
+              "id": 14,
+              "title": "Finding Area and Perimeter",
+              "description": "Calculate area and perimeter for basic 2D geometric shapes.",
+              "assignmentContent": "Tubineus talio audentia vivo vestrum corroboro ustulo bestia enim adicio. Alias trado urbs stips aliqua asperiores arma. Administratio calco illum campana vigor velit.",
+              "dueDate": "2023-09-30",
+              "teacherId": 1,
+              "createdAt": "2024-04-18T02:44:31.742Z",
+              "updatedAt": "2024-04-18T02:44:31.742Z",
+              "AssignmentClasses": [
+                  {
+                      "classId": 3,
+                      "className": "Geometry - Period 3",
+                      "teacherId": 1
+                  }
+              ],
+              "AssignmentTeacherFirstName": "Demo",
+              "AssignmentTeacherLastName": "Teacher"
+          },
+          {
+              "id": 15,
+              "title": "Finding Volume",
+              "description": "Calculate volume for basic 3D geometric figures.",
+              "assignmentContent": "Beatus agnitio tener crustulum aufero vaco degero adsuesco illum. Demergo advoco textilis caries totus. Degero crur textilis decretum curo ara creator.",
+              "dueDate": "2024-03-08",
+              "teacherId": 1,
+              "createdAt": "2024-04-18T02:44:31.742Z",
+              "updatedAt": "2024-04-18T02:44:31.742Z",
+              "AssignmentClasses": [
+                  {
+                      "classId": 3,
+                      "className": "Geometry - Period 3",
+                      "teacherId": 1
+                  }
+              ],
+              "AssignmentTeacherFirstName": "Demo",
+              "AssignmentTeacherLastName": "Teacher"
+          },
+          {
+              "id": 3,
+              "title": "Solving Linear Equations",
+              "description": "Practice solving basic linear equations with one variable.",
+              "assignmentContent": "Viridis animus cinis deleniti cinis sulum candidus. Deleniti ara capitulus aestus verbum uberrime nobis. Abeo labore aegrotatio admoneo volva denuncio solum ago voluptate aptus.",
+              "dueDate": "2023-09-08",
+              "teacherId": 2,
+              "createdAt": "2024-04-18T02:44:31.742Z",
+              "updatedAt": "2024-04-18T02:44:31.742Z",
+              "AssignmentTeacherFirstName": "First",
+              "AssignmentTeacherLastName": "Teacher"
+          },
+          {
+              "id": 4,
+              "title": "Solving Systems of Equations",
+              "description": "Practice solving systems of linear equations graphically and algebraically.",
+              "assignmentContent": "Cedo vulariter sono temeritas voluptatum conqueror. Tandem argentum vestrum aegrus tutis adulescens solum ocer vinum. Cibo confugo nisi sono coadunatio arguo animus.",
+              "dueDate": "2024-03-08",
+              "teacherId": 2,
+              "createdAt": "2024-04-18T02:44:31.742Z",
+              "updatedAt": "2024-04-18T02:44:31.742Z",
+              "AssignmentTeacherFirstName": "First",
+              "AssignmentTeacherLastName": "Teacher"
+          },
+          {
+              "id": 9,
+              "title": "Solving Quadratic Equations",
+              "description": "Practice solving quadratic equations and graphing parabolas.",
+              "assignmentContent": "Vulpes decerno vilicus curia. Defungo sui canis dignissimos. Praesentium super votum.",
+              "dueDate": "2023-09-01",
+              "teacherId": 2,
+              "createdAt": "2024-04-18T02:44:31.742Z",
+              "updatedAt": "2024-04-18T02:44:31.742Z",
+              "AssignmentTeacherFirstName": "First",
+              "AssignmentTeacherLastName": "Teacher"
+          },
+          {
+              "id": 10,
+              "title": "Properties of Polynomial Functions",
+              "description": "Practice identifying properties of polynomial functions graphically and algebraically.",
+              "assignmentContent": "Torrens quibusdam venia absconditus. Averto comburo cauda. At admoneo curo speciosus culpa hic vitiosus ipsa.",
+              "dueDate": "2024-03-08",
+              "teacherId": 2,
+              "createdAt": "2024-04-18T02:44:31.742Z",
+              "updatedAt": "2024-04-18T02:44:31.742Z",
+              "AssignmentTeacherFirstName": "First",
+              "AssignmentTeacherLastName": "Teacher"
+          },
+          {
+              "id": 16,
+              "title": "Introduction to Shapes and Figures",
+              "description": "Explore basic 2D geometric shapes and 3D figures and their properties.",
+              "assignmentContent": "Color cuius veritas theca. Tyrannus degenero careo sustineo defero cui calamitas nemo creator. Sordeo concido despecto caveo.",
+              "dueDate": "2023-09-15",
+              "teacherId": 2,
+              "createdAt": "2024-04-18T02:44:31.742Z",
+              "updatedAt": "2024-04-18T02:44:31.742Z",
+              "AssignmentTeacherFirstName": "First",
+              "AssignmentTeacherLastName": "Teacher"
+          },
+          {
+              "id": 17,
+              "title": "Finding Area and Perimeter",
+              "description": "Calculate area and perimeter for basic 2D geometric shapes.",
+              "assignmentContent": "Clarus tenax surgo pauci cavus paulatim aspernatur bestia vigilo cunabula. Valetudo officia autus clementia territo terebro. Adversus acies inflammatio volva timidus appello admoveo.",
+              "dueDate": "2023-09-30",
+              "teacherId": 2,
+              "createdAt": "2024-04-18T02:44:31.742Z",
+              "updatedAt": "2024-04-18T02:44:31.742Z",
+              "AssignmentTeacherFirstName": "First",
+              "AssignmentTeacherLastName": "Teacher"
+          },
+          {
+              "id": 18,
+              "title": "Finding Volume",
+              "description": "Calculate volume for basic 3D geometric figures.",
+              "assignmentContent": "Cogo charisma quidem speciosus sumptus rem audio quo verto. Vere dolor auxilium vivo doloribus aetas. Porro aer aiunt amissio summisse comminor cito.",
+              "dueDate": "2024-03-08",
+              "teacherId": 2,
+              "createdAt": "2024-04-18T02:44:31.742Z",
+              "updatedAt": "2024-04-18T02:44:31.742Z",
+              "AssignmentTeacherFirstName": "First",
+              "AssignmentTeacherLastName": "Teacher"
+          },
+          {
+              "id": 5,
+              "title": "Solving Linear Equations",
+              "description": "Practice solving basic linear equations with one variable.",
+              "assignmentContent": "Audax conspergo adficio tutamen. Torrens amaritudo crux surgo doloremque deripio absorbeo. Ciminatio stipes culpo beatae placeat officiis ambitus.",
+              "dueDate": "2023-09-08",
+              "teacherId": 3,
+              "createdAt": "2024-04-18T02:44:31.742Z",
+              "updatedAt": "2024-04-18T02:44:31.742Z",
+              "AssignmentTeacherFirstName": "Third",
+              "AssignmentTeacherLastName": "Teacher"
+          },
+          {
+              "id": 6,
+              "title": "Solving Systems of Equations",
+              "description": "Practice solving systems of linear equations graphically and algebraically.",
+              "assignmentContent": "Calamitas turba cresco auctor ipsa custodia volup. Viduo demulceo convoco creo collum veritas suffoco. Testimonium vorax depulso apparatus deorsum.",
+              "dueDate": "2024-03-08",
+              "teacherId": 3,
+              "createdAt": "2024-04-18T02:44:31.742Z",
+              "updatedAt": "2024-04-18T02:44:31.742Z",
+              "AssignmentTeacherFirstName": "Third",
+              "AssignmentTeacherLastName": "Teacher"
+          },
+          {
+              "id": 11,
+              "title": "Solving Quadratic Equations",
+              "description": "Practice solving quadratic equations and graphing parabolas.",
+              "assignmentContent": "Anser speciosus adsuesco. Conscendo decipio cribro. Pecto absconditus infit sublime carus.",
+              "dueDate": "2023-09-01",
+              "teacherId": 3,
+              "createdAt": "2024-04-18T02:44:31.742Z",
+              "updatedAt": "2024-04-18T02:44:31.742Z",
+              "AssignmentTeacherFirstName": "Third",
+              "AssignmentTeacherLastName": "Teacher"
+          },
+          {
+              "id": 12,
+              "title": "Properties of Polynomial Functions",
+              "description": "Practice identifying properties of polynomial functions graphically and algebraically.",
+              "assignmentContent": "Articulus vir angelus teres villa exercitationem calcar vulariter. Sollicito tui adficio cetera commodo soleo vicinus. Cado volaticus desidero spero cauda desipio.",
+              "dueDate": "2024-03-08",
+              "teacherId": 3,
+              "createdAt": "2024-04-18T02:44:31.742Z",
+              "updatedAt": "2024-04-18T02:44:31.742Z",
+              "AssignmentTeacherFirstName": "Third",
+              "AssignmentTeacherLastName": "Teacher"
+          },
+          {
+              "id": 19,
+              "title": "Introduction to Shapes and Figures",
+              "description": "Explore basic 2D geometric shapes and 3D figures and their properties.",
+              "assignmentContent": "A votum vinculum aro ulterius benigne. Vindico templum ventito cariosus praesentium usitas. Amplus contabesco cavus.",
+              "dueDate": "2023-09-15",
+              "teacherId": 3,
+              "createdAt": "2024-04-18T02:44:31.742Z",
+              "updatedAt": "2024-04-18T02:44:31.742Z",
+              "AssignmentTeacherFirstName": "Third",
+              "AssignmentTeacherLastName": "Teacher"
+          },
+          {
+              "id": 20,
+              "title": "Finding Area and Perimeter",
+              "description": "Calculate area and perimeter for basic 2D geometric shapes.",
+              "assignmentContent": "Taedium vilicus tantum comitatus aeger audeo trucido incidunt vorago verbum. Perferendis unde capitulus amplexus amplus debitis conduco angulus consequatur delicate. Capio pecco volva supplanto clamo corporis verecundia.",
+              "dueDate": "2023-09-30",
+              "teacherId": 3,
+              "createdAt": "2024-04-18T02:44:31.742Z",
+              "updatedAt": "2024-04-18T02:44:31.742Z",
+              "AssignmentTeacherFirstName": "Third",
+              "AssignmentTeacherLastName": "Teacher"
+          },
+          {
+              "id": 21,
+              "title": "Finding Volume",
+              "description": "Calculate volume for basic 3D geometric figures.",
+              "assignmentContent": "Sponte accusator creber eveniet ciminatio complectus patrocinor cohaero saepe. Contabesco suffragium cuppedia. Curvo charisma maxime tot.",
+              "dueDate": "2024-03-08",
+              "teacherId": 3,
+              "createdAt": "2024-04-18T02:44:31.742Z",
+              "updatedAt": "2024-04-18T02:44:31.742Z",
+              "AssignmentTeacherFirstName": "Third",
+              "AssignmentTeacherLastName": "Teacher"
+          },
+          {
+              "id": 1,
+              "title": "Solving Linear Equations",
+              "description": "Practice solving basic linear equations with one variable.",
+              "assignmentContent": "Thymbra cras varius suffoco assumenda caste thymbra comes ustilo auditor. Sustineo ter cubo cognomen odio viriliter. Conatus teneo absque arx corpus vigor.",
+              "dueDate": "2024-09-08",
+              "teacherId": 1,
+              "createdAt": "2024-04-18T02:44:31.742Z",
+              "updatedAt": "2024-04-25T20:20:35.900Z",
+              "AssignmentClasses": [
+                  {
+                      "classId": 1,
+                      "className": "Algebra - Period 1",
+                      "teacherId": 1
+                  },
+                  {
+                      "classId": 2,
+                      "className": "Algebra - Period 2",
+                      "teacherId": 1
+                  }
+              ],
+              "AssignmentTeacherFirstName": "Demo",
+              "AssignmentTeacherLastName": "Teacher"
+          }
+      ]
+    }
 
-```
+  ```
 
 
 ### Get details of an Assignment from an id
@@ -1952,37 +1951,37 @@ Returns the details of an assignment specified by its id.
 
 #### If the current user is a teacher:
 
-    ```json
-{
-    "Assignment": {
-        "id": 1,
-        "title": "Solving Linear Equations",
-        "description": "Practice solving basic linear equations with one variable.",
-        "assignmentContent": "Thymbra cras varius suffoco assumenda caste thymbra comes ustilo auditor. Sustineo ter cubo cognomen odio viriliter. Conatus teneo absque arx corpus vigor.",
-        "dueDate": "2024-09-08",
-        "teacherId": 1,
-        "createdAt": "2024-04-18T02:44:31.742Z",
-        "updatedAt": "2024-04-25T20:20:35.900Z",
-        "AssignmentClasses": [
-            {
-                "classId": 1,
-                "className": "Algebra - Period 1",
-                "teacherId": 1,
-                "teacherUserId": 1
-            },
-            {
-                "classId": 2,
-                "className": "Algebra - Period 2",
-                "teacherId": 1,
-                "teacherUserId": 1
-            }
-        ],
-        "AssignmentTeacherFirstName": "Demo",
-        "AssignmentTeacherLastName": "Teacher",
-        "AssignmentTeacherUserId": 1
+  ```json
+    {
+      "Assignment": {
+          "id": 1,
+          "title": "Solving Linear Equations",
+          "description": "Practice solving basic linear equations with one variable.",
+          "assignmentContent": "Thymbra cras varius suffoco assumenda caste thymbra comes ustilo auditor. Sustineo ter cubo cognomen odio viriliter. Conatus teneo absque arx corpus vigor.",
+          "dueDate": "2024-09-08",
+          "teacherId": 1,
+          "createdAt": "2024-04-18T02:44:31.742Z",
+          "updatedAt": "2024-04-25T20:20:35.900Z",
+          "AssignmentClasses": [
+              {
+                  "classId": 1,
+                  "className": "Algebra - Period 1",
+                  "teacherId": 1,
+                  "teacherUserId": 1
+              },
+              {
+                  "classId": 2,
+                  "className": "Algebra - Period 2",
+                  "teacherId": 1,
+                  "teacherUserId": 1
+              }
+          ],
+          "AssignmentTeacherFirstName": "Demo",
+          "AssignmentTeacherLastName": "Teacher",
+          "AssignmentTeacherUserId": 1
+      }
     }
-}
-```
+  ```
 
 
 * Error response: Couldn't find an assignment with the specified id
@@ -1992,9 +1991,9 @@ Returns the details of an assignment specified by its id.
   * Body:
 
     ```json
-    {
-      "message": "Assignment couldn't be found"
-    }
+      {
+        "message": "Assignment couldn't be found"
+      }
     ```
 
 ### Create an Assignment
@@ -2011,13 +2010,13 @@ Creates and returns a new assignment that can be assigned to any classes owned b
   * Body:
 
     ```json
-    {
-      "title": "new assignment",
-      "description": "new assignment description",
-      "assignmentContent": "Assignment content can be uploaded here.",
-      "dueDate": "2024-09-03",
-      "selectedClasses": [1, 2, 3]
-    }
+      {
+        "title": "new assignment",
+        "description": "new assignment description",
+        "assignmentContent": "Assignment content can be uploaded here.",
+        "dueDate": "2024-09-03",
+        "selectedClasses": [1, 2, 3]
+      }
     ```
 
 * Successful Response
@@ -2026,18 +2025,18 @@ Creates and returns a new assignment that can be assigned to any classes owned b
     * Content-Type: application/json
   * Body:
 
-```json
- {
-    "id": 26,
-    "title": "new assignment",
-    "description": "new assignment description",
-    "dueDate": "2024-09-03",
-    "assignmentContent": "Assignment content can be uploaded here.",
-    "teacherId": 1,
-    "updatedAt": "2024-05-01T02:27:27.640Z",
-    "createdAt": "2024-05-01T02:27:27.640Z"
-}
-```
+  ```json
+  {
+      "id": 26,
+      "title": "new assignment",
+      "description": "new assignment description",
+      "dueDate": "2024-09-03",
+      "assignmentContent": "Assignment content can be uploaded here.",
+      "teacherId": 1,
+      "updatedAt": "2024-05-01T02:27:27.640Z",
+      "createdAt": "2024-05-01T02:27:27.640Z"
+    }
+  ```
 
 ### Edit an Assignment
 
@@ -2052,7 +2051,7 @@ Updates and returns an existing assignment.
     * Content-Type: application/json
   * Body:
 
-```json
+  ```json
     {
       "title": "edited assignment title",
       "description": "edited assignment description",
@@ -2060,7 +2059,7 @@ Updates and returns an existing assignment.
       "dueDate": "2024-09-30",
       "selectedClasses": [1, 2]
     }
-```
+  ```
 
 * Successful Response
   * Status Code: 200
@@ -2068,32 +2067,32 @@ Updates and returns an existing assignment.
     * Content-Type: application/json
   * Body:
 
-```json
-  {
-    "id": 26,
-    "title": "edited assignment title",
-    "description": "edited assignment description",
-    "assignmentContent": "Assignment content can be uploaded here.",
-    "dueDate": "2024-09-30",
-    "teacherId": 1,
-    "createdAt": "2024-05-01T02:27:27.640Z",
-    "updatedAt": "2024-05-01T02:32:48.442Z",
-    "ClassAssignments": [
-        {
-            "assignmentId": 26,
-            "classId": 1
-        },
-        {
-            "assignmentId": 26,
-            "classId": 2
-        },
-        {
-            "assignmentId": 26,
-            "classId": 3
-        }
-    ]
-  }
-```
+  ```json
+    {
+      "id": 26,
+      "title": "edited assignment title",
+      "description": "edited assignment description",
+      "assignmentContent": "Assignment content can be uploaded here.",
+      "dueDate": "2024-09-30",
+      "teacherId": 1,
+      "createdAt": "2024-05-01T02:27:27.640Z",
+      "updatedAt": "2024-05-01T02:32:48.442Z",
+      "ClassAssignments": [
+          {
+              "assignmentId": 26,
+              "classId": 1
+          },
+          {
+              "assignmentId": 26,
+              "classId": 2
+          },
+          {
+              "assignmentId": 26,
+              "classId": 3
+          }
+      ]
+    }
+  ```
 
 * Error Response: Body validation error
   * Status Code: 400
@@ -2101,7 +2100,7 @@ Updates and returns an existing assignment.
     * Content-Type: application/json
   * Body:
 
-```json
+  ```json
     {
       "message": "Bad Request", // (or "Validation error" if generated by Sequelize),
       "errors": {
@@ -2110,7 +2109,7 @@ Updates and returns an existing assignment.
         "description": "Lesson description is required",
       }
     }
-```
+  ```
 
 * Error response: Couldn't find a Class with the specified id
   * Status Code: 404
@@ -2118,11 +2117,11 @@ Updates and returns an existing assignment.
     * Content-Type: application/json
   * Body:
 
-```json
+  ```json
     {
       "message": "Lesson couldn't be found"
     }
-```
+  ```
 
 
 ### Delete an Assignment
@@ -2143,9 +2142,9 @@ Deletes an existing assignment.
   * Body:
 
     ```json
-    {
-      "message": "Successfully deleted"
-    }
+      {
+        "message": "Successfully deleted"
+      }
     ```
 
 * Error response: Couldn't find an Assignment with the specified id
@@ -2155,7 +2154,7 @@ Deletes an existing assignment.
   * Body:
 
     ```json
-    {
-      "message": "Assignment couldn't be found"
-    }
+      {
+        "message": "Assignment couldn't be found"
+      }
     ```
