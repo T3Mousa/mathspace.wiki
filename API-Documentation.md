@@ -630,69 +630,69 @@ Returns the details of a class specified by its id.
 
   #### If the current user is a student:
 
-    ```json
-    {
+      ```json
+  {
+    "id": 1,
+    "name": "Algebra 1",
+    "classImg": "class image url",
+    "description": "Algebra 1 introduces variables, algebraic expressions, equations, inequalities, functions, and all their multiple representations.",
+    "teacherId": 1,
+    "createdAt": "2021-11-19 20:39:36",
+    "updatedAt": "2021-11-19 20:39:36",
+    "Instructor": {
       "id": 1,
-      "name": "Algebra 1",
-      "classImg": "class image url",
-      "description": "Algebra 1 introduces variables, algebraic expressions, equations, inequalities, functions, and all their multiple representations.",
-      "teacherId": 1,
-      "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-19 20:39:36",
-      "Instructor": {
+      "firstName": "John",
+      "lastName": "Smith",
+      "email": "john.smith@gmail.com"
+    },
+    "Lessons": [
+      {
         "id": 1,
-        "firstName": "John",
-        "lastName": "Smith",
-        "email": "john.smith@gmail.com"
-        },
-      "Lessons": [
-          {
-            "id": 1,
-            "title": ,
-            "lessonImg": ,
-            "description": ,
-            "lessonContent": ,
-          },
-          {
-            "id": 2,
-            "title": ,
-            "lessonImg": ,
-            "description": ,
-            "lessonContent": ,
-          }
-        ],
-      "Assignments": [
-          {
-            "id": 1,
-            "title": ,
-            "description": ,
-            "assignmentContent": ,
-            "dueDate": ,
-          },
-          {
-            "id": 2,
-            "title": ,
-            "description": ,
-            "assignmentContent": ,
-            "dueDate": ,
-          }
-       ],
-      "Grades": [
-          {
-            "id": 1,
-            "assignmentId": 1,
-            "isCompleted": true,
-            "grade": 99
-          },
-          {
-            "id": 2,
-            "assignmentId": 2,
-            "isCompleted": false,
-            "grade": null
-          }
-        ]
-    }
-    ```
+        "title": ,
+        "lessonImg": ,
+        "description": ,
+        "lessonContent": ,
+      },
+      {
+        "id": 2,
+        "title": ,
+        "lessonImg": ,
+        "description": ,
+        "lessonContent": ,
+      }
+    ],
+    "Assignments": [
+      {
+        "id": 1,
+        "title": ,
+        "description": ,
+        "assignmentContent": ,
+        "dueDate": ,
+      },
+      {
+        "id": 2,
+        "title": ,
+        "description": ,
+        "assignmentContent": ,
+        "dueDate": ,
+      }
+    ],
+    "Grades": [
+      {
+        "id": 1,
+        "assignmentId": 1,
+        "isCompleted": true,
+        "grade": 99
+      },
+      {
+        "id": 2,
+        "assignmentId": 2,
+        "isCompleted": false,
+        "grade": null
+      }
+    ]
+  }
+  ```
 
 * Error response: Couldn't find a Class with the specified id
   * Status Code: 404
