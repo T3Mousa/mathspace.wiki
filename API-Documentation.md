@@ -630,7 +630,7 @@ Returns the details of a class specified by its id.
 
   #### If the current user is a student:
 
-      ```json
+  ```json
   {
     "id": 1,
     "name": "Algebra 1",
