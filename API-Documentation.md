@@ -311,322 +311,322 @@ Returns the details of a class specified by its id.
 
 #### If the current user is a teacher:
 
-    ```json
-    {
-      "Class": {
-          "id": 1,
-          "name": "Algebra - Period 1",
-          "classImg": "https://loremflickr.com/640/480/nature?lock=7039012478910464",
-          "description": "Algebra 1 introduces variables, algebraic expressions, equations, inequalities, functions, and all their multiple representations.",
-          "teacherId": 1,
-          "createdAt": "2024-04-18T02:44:31.686Z",
-          "updatedAt": "2024-04-18T02:44:31.686Z",
-          "ClassEnrollments": [
+  ```json
+  {
+    "Class": {
+      "id": 1,
+      "name": "Algebra - Period 1",
+      "classImg": "https://loremflickr.com/640/480/nature?lock=7039012478910464",
+      "description": "Algebra 1 introduces variables, algebraic expressions, equations, inequalities, functions, and all their multiple representations.",
+      "teacherId": 1,
+      "createdAt": "2024-04-18T02:44:31.686Z",
+      "updatedAt": "2024-04-18T02:44:31.686Z",
+      "ClassEnrollments": [
+        {
+          "studentId": 1,
+          "Student": {
+            "userId": 4,
+            "User": {
+              "id": 4,
+              "firstName": "Demo",
+              "lastName": "Student",
+              "email": "demo_student@user.io"
+            },
+            "Grades": [
               {
-                  "studentId": 1,
-                  "Student": {
-                      "userId": 4,
-                      "User": {
-                          "id": 4,
-                          "firstName": "Demo",
-                          "lastName": "Student",
-                          "email": "demo_student@user.io"
-                        },
-                      "Grades": [
-                          {
-                              "assignmentId": 1,
-                              "grade": "97.50"
-                          },
-                          {
-                              "assignmentId": 2,
-                              "grade": null
-                          },
-                          {
-                              "assignmentId": 16,
-                              "grade": "91.50"
-                          },
-                          {
-                              "assignmentId": 17,
-                              "grade": "89.00"
-                          },
-                          {
-                              "assignmentId": 18,
-                              "grade": null
-                          }
-                        ],
-                      "averageGrade": 92.7
-                    }
+                "assignmentId": 1,
+                "grade": "97.50"
               },
               {
-                  "studentId": 2,
-                  "Student": {
-                      "userId": 5,
-                      "User": {
-                          "id": 5,
-                          "firstName": "First",
-                          "lastName": "Student",
-                          "email": "student1@user.io"
-                        },
-                      "Grades": [
-                          {
-                              "assignmentId": 1,
-                              "grade": "90.50"
-                          },
-                          {
-                              "assignmentId": 2,
-                              "grade": null
-                          },
-                          {
-                              "assignmentId": 16,
-                              "grade": "95.50"
-                          },
-                          {
-                              "assignmentId": 17,
-                              "grade": "92.00"
-                          },
-                          {
-                              "assignmentId": 18,
-                              "grade": null
-                          }
-                        ],
-                      "averageGrade": 92.7
-                    }
+                "assignmentId": 2,
+                "grade": null
               },
               {
-                  "studentId": 3,
-                  "Student": {
-                      "userId": 6,
-                      "User": {
-                          "id": 6,
-                          "firstName": "Second",
-                          "lastName": "Student",
-                          "email": "student2@user.io"
-                        },
-                      "Grades": [
-                          {
-                              "assignmentId": 1,
-                              "grade": "86.50"
-                          },
-                          {
-                              "assignmentId": 2,
-                              "grade": null
-                          },
-                          {
-                              "assignmentId": 16,
-                              "grade": "83.50"
-                          },
-                          {
-                              "assignmentId": 17,
-                              "grade": "87.50"
-                          },
-                          {
-                              "assignmentId": 18,
-                              "grade": null
-                          }
-                        ],
-                      "averageGrade": 85.8
-                    }
+                "assignmentId": 16,
+                "grade": "91.50"
+              },
+              {
+                "assignmentId": 17,
+                "grade": "89.00"
+              },
+              {
+                "assignmentId": 18,
+                "grade": null
               }
-          ],
-          "ClassLessons": [
+            ],
+            "averageGrade": 92.7
+          }
+        },
+        {
+          "studentId": 2,
+          "Student": {
+            "userId": 5,
+            "User": {
+              "id": 5,
+              "firstName": "First",
+              "lastName": "Student",
+              "email": "student1@user.io"
+            },
+            "Grades": [
               {
-                  "classId": 1,
-                  "lessonId": 12,
-                  "Lesson": {
-                      "id": 12,
-                      "title": "Rational Expressions",
-                      "lessonImg": "https://loremflickr.com/640/480/abstract?lock=2907514718912512",
-                      "description": "Explore rational expressions and learn how to simplify them.",
-                      "lessonContent": "Ultio repudiandae placeat. Balbus quam comprehendo cedo aperio culpa. Demo tempore decipio statim adflicto."
-                  }
+                "assignmentId": 1,
+                "grade": "90.50"
               },
               {
-                  "classId": 1,
-                  "lessonId": 28,
-                  "Lesson": {
-                      "id": 28,
-                      "title": "lesson title",
-                      "lessonImg": "",
-                      "description": "lesson description",
-                      "lessonContent": "https://mathspacebucket.s3.amazonaws.com/1713410873696.jpg"
-                  }
+                "assignmentId": 2,
+                "grade": null
               },
               {
-                  "classId": 1,
-                  "lessonId": 1,
-                  "Lesson": {
-                      "id": 1,
-                      "title": "Introduction to Algebra  edit1",
-                      "lessonImg": "https://loremflickr.com/640/480/abstract?lock=843592721498112",
-                      "description": "EDIT: Basic concepts and terminology in Algebra.",
-                      "lessonContent": "https://mathspacebucket.s3.us-east-2.amazonaws.com/1713987190964.pdf"
-                  }
+                "assignmentId": 16,
+                "grade": "95.50"
               },
               {
-                  "classId": 1,
-                  "lessonId": 2,
-                  "Lesson": {
-                      "id": 2,
-                      "title": "Linear Equations",
-                      "lessonImg": "https://loremflickr.com/640/480/abstract?lock=3004288011862016",
-                      "description": "Solving and graphing linear equations.",
-                      "lessonContent": "https://mathspacebucket.s3.us-east-2.amazonaws.com/1713987253476.pdf"
-                  }
+                "assignmentId": 17,
+                "grade": "92.00"
               },
               {
-                  "classId": 1,
-                  "lessonId": 3,
-                  "Lesson": {
-                      "id": 3,
-                      "title": "Linear Systems of Equations",
-                      "lessonImg": "https://loremflickr.com/640/480/abstract?lock=6044128580206592",
-                      "description": "Solving and graphing linear systems of equations.Corrupti surculus canto colligo sophismata ver. ",
-                      "lessonContent": "https://mathspacebucket.s3.us-east-2.amazonaws.com/1713987512638.pdf"
-                  }
-              },
-              {
-                  "classId": 1,
-                  "lessonId": 10,
-                  "Lesson": {
-                      "id": 10,
-                      "title": "Quadratic Equations",
-                      "lessonImg": "https://loremflickr.com/640/480/abstract?lock=4245355115839488",
-                      "description": "Learn how to solve quadratic equations and analyze their graphs.",
-                      "lessonContent": "https://mathspacebucket.s3.us-east-2.amazonaws.com/1713988470933.jpg"
-                  }
-              },
-              {
-                  "classId": 1,
-                  "lessonId": 11,
-                  "Lesson": {
-                      "id": 11,
-                      "title": "Polynomial Functions",
-                      "lessonImg": "https://loremflickr.com/640/480/abstract?lock=6228190798282752",
-                      "description": "Study polynomial functions and their properties.",
-                      "lessonContent": "Somnus aequitas repudiandae deporto. Subiungo cerno strues victoria creta architecto socius atrocitas. Utique animi theatrum articulus quaerat."
-                  }
+                "assignmentId": 18,
+                "grade": null
               }
-          ],
-          "ClassAssignments": [
+            ],
+            "averageGrade": 92.7
+          }
+        },
+        {
+          "studentId": 3,
+          "Student": {
+            "userId": 6,
+            "User": {
+              "id": 6,
+              "firstName": "Second",
+              "lastName": "Student",
+              "email": "student2@user.io"
+            },
+            "Grades": [
               {
-                  "classId": 1,
-                  "assignmentId": 2,
-                  "Assignment": {
-                      "id": 2,
-                      "title": "Solving Systems of Equations",
-                      "description": "Practice solving systems of linear equations graphically and algebraically.",
-                      "assignmentContent": "Suspendo denego tredecim audeo quos cedo creo cruentus tersus videlicet. ",
-                      "dueDate": "2024-03-08",
-                      "Grades": [
-                          {
-                            "id": 8,
-                            "assignmentId": 2,
-                            "studentId": 1,
-                            "isCompleted": false,
-                            "grade": null
-                          },
-                          {
-                            "id": 9,
-                            "assignmentId": 2,
-                            "studentId": 2,
-                            "isCompleted": false,
-                            "grade": null
-                          },
-                          {
-                            "id": 10,
-                            "assignmentId": 2,
-                            "studentId": 3,
-                            "isCompleted": false,
-                            "grade": null
-                          }
-                      ]
-                  }
+                "assignmentId": 1,
+                "grade": "86.50"
               },
               {
-                  "classId": 1,
-                  "assignmentId": 7,
-                  "Assignment": {
-                      "id": 7,
-                      "title": "Solving Quadratic Equations",
-                      "description": "Practice solving quadratic equations and graphing parabolas.",
-                      "assignmentContent": "Patruus cohaero vos taedium paulatim vespillo. Velut assentator tibi. Trepide ultio aliquid rerum arma.",
-                      "dueDate": "2023-09-01",
-                      "Grades": []
-                  }
+                "assignmentId": 2,
+                "grade": null
               },
               {
-                  "classId": 1,
-                  "assignmentId": 8,
-                  "Assignment": {
-                      "id": 8,
-                      "title": "Properties of Polynomial Functions",
-                      "description": "Practice identifying properties of polynomial functions graphically and algebraically.",
-                      "assignmentContent": "Pecco crudelis concido absque cubo magnam. Vulgus sum veritatis acerbitas celer apostolus crudelis facilis uredo mollitia. Reiciendis curriculum dedecor quos annus corrumpo auditor.",
-                      "dueDate": "2024-03-08",
-                      "Grades": []
-                  }
+                "assignmentId": 16,
+                "grade": "83.50"
               },
               {
-                  "classId": 1,
-                  "assignmentId": 1,
-                  "Assignment": {
-                      "id": 1,
-                      "title": "Solving Linear Equations",
-                      "description": "Practice solving basic linear equations with one variable.",
-                      "assignmentContent": "Thymbra cras varius suffoco assumenda caste thymbra comes ustilo auditor. Sustineo ter cubo cognomen odio viriliter. Conatus teneo absque arx corpus vigor.",
-                      "dueDate": "2024-09-08",
-                      "Grades": [
-                          {
-                            "id": 1,
-                            "assignmentId": 1,
-                            "studentId": 1,
-                            "isCompleted": true,
-                            "grade": "97.50"
-                          },
-                          {
-                            "id": 2,
-                            "assignmentId": 1,
-                            "studentId": 2,
-                            "isCompleted": true,
-                            "grade": "90.50"
-                          },
-                          {
-                            "id": 3,
-                            "assignmentId": 1,
-                            "studentId": 3,
-                            "isCompleted": true,
-                            "grade": "86.50"
-                          }
-                      ]
-                  }
+                "assignmentId": 17,
+                "grade": "87.50"
+              },
+              {
+                "assignmentId": 18,
+                "grade": null
               }
-          ],
-          "Students": [
+            ],
+            "averageGrade": 85.8
+          }
+        }
+      ],
+      "ClassLessons": [
+        {
+          "classId": 1,
+          "lessonId": 12,
+          "Lesson": {
+            "id": 12,
+            "title": "Rational Expressions",
+            "lessonImg": "https://loremflickr.com/640/480/abstract?lock=2907514718912512",
+            "description": "Explore rational expressions and learn how to simplify them.",
+            "lessonContent": "Ultio repudiandae placeat. Balbus quam comprehendo cedo aperio culpa. Demo tempore decipio statim adflicto."
+          }
+        },
+        {
+          "classId": 1,
+          "lessonId": 28,
+          "Lesson": {
+            "id": 28,
+            "title": "lesson title",
+            "lessonImg": "",
+            "description": "lesson description",
+            "lessonContent": "https://mathspacebucket.s3.amazonaws.com/1713410873696.jpg"
+          }
+        },
+        {
+          "classId": 1,
+          "lessonId": 1,
+          "Lesson": {
+            "id": 1,
+            "title": "Introduction to Algebra  edit1",
+            "lessonImg": "https://loremflickr.com/640/480/abstract?lock=843592721498112",
+            "description": "EDIT: Basic concepts and terminology in Algebra.",
+            "lessonContent": "https://mathspacebucket.s3.us-east-2.amazonaws.com/1713987190964.pdf"
+          }
+        },
+        {
+          "classId": 1,
+          "lessonId": 2,
+          "Lesson": {
+            "id": 2,
+            "title": "Linear Equations",
+            "lessonImg": "https://loremflickr.com/640/480/abstract?lock=3004288011862016",
+            "description": "Solving and graphing linear equations.",
+            "lessonContent": "https://mathspacebucket.s3.us-east-2.amazonaws.com/1713987253476.pdf"
+          }
+        },
+        {
+          "classId": 1,
+          "lessonId": 3,
+          "Lesson": {
+            "id": 3,
+            "title": "Linear Systems of Equations",
+            "lessonImg": "https://loremflickr.com/640/480/abstract?lock=6044128580206592",
+            "description": "Solving and graphing linear systems of equations.Corrupti surculus canto colligo sophismata ver. ",
+            "lessonContent": "https://mathspacebucket.s3.us-east-2.amazonaws.com/1713987512638.pdf"
+          }
+        },
+        {
+          "classId": 1,
+          "lessonId": 10,
+          "Lesson": {
+            "id": 10,
+            "title": "Quadratic Equations",
+            "lessonImg": "https://loremflickr.com/640/480/abstract?lock=4245355115839488",
+            "description": "Learn how to solve quadratic equations and analyze their graphs.",
+            "lessonContent": "https://mathspacebucket.s3.us-east-2.amazonaws.com/1713988470933.jpg"
+          }
+        },
+        {
+          "classId": 1,
+          "lessonId": 11,
+          "Lesson": {
+            "id": 11,
+            "title": "Polynomial Functions",
+            "lessonImg": "https://loremflickr.com/640/480/abstract?lock=6228190798282752",
+            "description": "Study polynomial functions and their properties.",
+            "lessonContent": "Somnus aequitas repudiandae deporto. Subiungo cerno strues victoria creta architecto socius atrocitas. Utique animi theatrum articulus quaerat."
+          }
+        }
+      ],
+      "ClassAssignments": [
+        {
+          "classId": 1,
+          "assignmentId": 2,
+          "Assignment": {
+            "id": 2,
+            "title": "Solving Systems of Equations",
+            "description": "Practice solving systems of linear equations graphically and algebraically.",
+            "assignmentContent": "Suspendo denego tredecim audeo quos cedo creo cruentus tersus videlicet. ",
+            "dueDate": "2024-03-08",
+            "Grades": [
               {
+                "id": 8,
+                "assignmentId": 2,
                 "studentId": 1,
-                "userId": 4,
-                "firstName": "Demo",
-                "lastName": "Student",
-                "email": "demo_student@user.io"
+                "isCompleted": false,
+                "grade": null
               },
               {
+                "id": 9,
+                "assignmentId": 2,
                 "studentId": 2,
-                "userId": 5,
-                "firstName": "First",
-                "lastName": "Student",
-                "email": "student1@user.io"
+                "isCompleted": false,
+                "grade": null
               },
               {
+                "id": 10,
+                "assignmentId": 2,
                 "studentId": 3,
-                "userId": 6,
-                "firstName": "Second",
-                "lastName": "Student",
-                "email": "student2@user.io"
+                "isCompleted": false,
+                "grade": null
               }
-          ]
-      }
+            ]
+          }
+        },
+        {
+          "classId": 1,
+          "assignmentId": 7,
+          "Assignment": {
+            "id": 7,
+            "title": "Solving Quadratic Equations",
+            "description": "Practice solving quadratic equations and graphing parabolas.",
+            "assignmentContent": "Patruus cohaero vos taedium paulatim vespillo. Velut assentator tibi. Trepide ultio aliquid rerum arma.",
+            "dueDate": "2023-09-01",
+            "Grades": []
+          }
+        },
+        {
+          "classId": 1,
+          "assignmentId": 8,
+          "Assignment": {
+            "id": 8,
+            "title": "Properties of Polynomial Functions",
+            "description": "Practice identifying properties of polynomial functions graphically and algebraically.",
+            "assignmentContent": "Pecco crudelis concido absque cubo magnam. Vulgus sum veritatis acerbitas celer apostolus crudelis facilis uredo mollitia. Reiciendis curriculum dedecor quos annus corrumpo auditor.",
+            "dueDate": "2024-03-08",
+            "Grades": []
+          }
+        },
+        {
+          "classId": 1,
+          "assignmentId": 1,
+          "Assignment": {
+            "id": 1,
+            "title": "Solving Linear Equations",
+            "description": "Practice solving basic linear equations with one variable.",
+            "assignmentContent": "Thymbra cras varius suffoco assumenda caste thymbra comes ustilo auditor. Sustineo ter cubo cognomen odio viriliter. Conatus teneo absque arx corpus vigor.",
+            "dueDate": "2024-09-08",
+            "Grades": [
+              {
+                "id": 1,
+                "assignmentId": 1,
+                "studentId": 1,
+                "isCompleted": true,
+                "grade": "97.50"
+              },
+              {
+                "id": 2,
+                "assignmentId": 1,
+                "studentId": 2,
+                "isCompleted": true,
+                "grade": "90.50"
+              },
+              {
+                "id": 3,
+                "assignmentId": 1,
+                "studentId": 3,
+                "isCompleted": true,
+                "grade": "86.50"
+              }
+            ]
+          }
+        }
+      ],
+      "Students": [
+        {
+          "studentId": 1,
+          "userId": 4,
+          "firstName": "Demo",
+          "lastName": "Student",
+          "email": "demo_student@user.io"
+        },
+        {
+          "studentId": 2,
+          "userId": 5,
+          "firstName": "First",
+          "lastName": "Student",
+          "email": "student1@user.io"
+        },
+        {
+          "studentId": 3,
+          "userId": 6,
+          "firstName": "Second",
+          "lastName": "Student",
+          "email": "student2@user.io"
+        }
+      ]
     }
-    ```
+  }
+  ```
 
   #### If the current user is a student:
 
@@ -2104,9 +2104,9 @@ Updates and returns an existing assignment.
     {
       "message": "Bad Request", // (or "Validation error" if generated by Sequelize),
       "errors": {
-        "name": "Lesson title is required",
+        "name": "Assignment title is required",
         // "classImg": "Class image is required",
-        "description": "Lesson description is required",
+        "description": "Assignment description is required",
       }
     }
   ```
@@ -2119,7 +2119,7 @@ Updates and returns an existing assignment.
 
   ```json
     {
-      "message": "Lesson couldn't be found"
+      "message": "Assignment couldn't be found"
     }
   ```
 
