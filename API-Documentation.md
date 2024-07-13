@@ -1387,37 +1387,37 @@ Returns the details of a lesson specified by its id.
 
 #### If the current user is a teacher:
 
-    ```json
-      {
-        "Lesson": {
-            "id": 1,
-            "title": "Introduction to Algebra  edit1",
-            "lessonImg": "https://loremflickr.com/640/480/abstract?lock=843592721498112",
-            "description": "EDIT: Basic concepts and terminology in Algebra.Turba rerum argumentum demo atrocitas vomito addo beneficium. Tepesco terra cattus demens varietas angustus. Corpus infit derelinquo comedo.",
-            "lessonContent": "https://mathspacebucket.s3.us-east-2.amazonaws.com/1713987190964.pdf",
-            "teacherId": 1,
-            "createdAt": "2024-04-18T02:44:31.709Z",
-            "updatedAt": "2024-04-24T19:33:11.586Z",
-            "LessonClasses": [
-                {
-                    "classId": 1,
-                    "className": "Algebra - Period 1",
-                    "teacherId": 1,
-                    "teacherUserId": 1
-                },
-                {
-                    "classId": 2,
-                    "className": "Algebra - Period 2",
-                    "teacherId": 1,
-                    "teacherUserId": 1
-                }
-            ],
-            "LessonTeacherFirstName": "Demo",
-            "LessonTeacherLastName": "Teacher",
-            "LessonTeacherUserId": 1
+  ```json
+  {
+    "Lesson": {
+      "id": 1,
+      "title": "Introduction to Algebra  edit1",
+      "lessonImg": "https://loremflickr.com/640/480/abstract?lock=843592721498112",
+      "description": "EDIT: Basic concepts and terminology in Algebra.Turba rerum argumentum demo atrocitas vomito addo beneficium. Tepesco terra cattus demens varietas angustus. Corpus infit derelinquo comedo.",
+      "lessonContent": "https://mathspacebucket.s3.us-east-2.amazonaws.com/1713987190964.pdf",
+      "teacherId": 1,
+      "createdAt": "2024-04-18T02:44:31.709Z",
+      "updatedAt": "2024-04-24T19:33:11.586Z",
+      "LessonClasses": [
+        {
+          "classId": 1,
+          "className": "Algebra - Period 1",
+          "teacherId": 1,
+          "teacherUserId": 1
+        },
+        {
+          "classId": 2,
+          "className": "Algebra - Period 2",
+          "teacherId": 1,
+          "teacherUserId": 1
         }
-      }
-    ```
+      ],
+      "LessonTeacherFirstName": "Demo",
+      "LessonTeacherLastName": "Teacher",
+      "LessonTeacherUserId": 1
+    }
+  }
+  ```
 
 
 * Error response: Couldn't find a Lesson with the specified id
