@@ -49,7 +49,7 @@ This page will guide you through the steps in creating S3 environmental variable
   - Click on the "Create Policy" button:
     - A new tab should have opened where you are brought to a "Specify permissions" page. Click on "JSON", then add the following JSON to the policy editor:
     <br>
-    <b>NOTE: Make sure to replace `<NAME OF BUCKET>` with your actual bucket name.</b>
+    <b>NOTE: Make sure to replace &lt;NAME OF BUCKET&gt; with your actual bucket name.</b>
     <br>
     <b>Example:</b> "Resource": "arn:aws:s3:::demo-s3-bucket/*"
 
